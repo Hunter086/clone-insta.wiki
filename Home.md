@@ -7,6 +7,7 @@ NPM
 https://www.npmjs.com/
 
 DOWNLOAD and Install XAMP OR OTHERS
+The sql DATABASE in repo
 
 Later to install previus requirement download proyect in you PC.
 
